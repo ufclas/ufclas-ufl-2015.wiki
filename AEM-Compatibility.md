@@ -1,5 +1,3 @@
-# AEM Compatibility
-
 The theme includes a folder that can be used to publish articles to an Adobe Experience Manager app. The Digital Publishing Tools for WordPress plugin allows you to create AEM articles from posts.
 
 ## Requirements
