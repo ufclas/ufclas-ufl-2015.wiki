@@ -21,7 +21,7 @@
 
 ## Widgets and Sidebars
 
-- [Adding the recent posts widget](./Widgets.md)
+- [Adding the recent posts widget](Widgets)
 - Adding widgets to specific pages
 
 ## Page Templates and Page Elements
