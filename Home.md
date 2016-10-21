@@ -8,6 +8,12 @@
 - Homepage hero image with content sections
 - UF Homepage template
 
+### Header and Footer
+- [Changing the site logo](Site-Logo)
+- Setting the site parent organization
+- Adding site contact information
+- Adding social media links (Facebook, Twitter, YouTube, Instagram, Blog)
+
 ## Menus
 
 - Main menu
@@ -25,8 +31,8 @@
 
 ## Site Settings and Advanced Topics
 
-- [Changing the logo](Site-Logo)
 - Setting the site header image
+- Adding a Google Analytics ID
 - Setting a background color
 - Adding custom CSS
 - Restricting access to pages
