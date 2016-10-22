@@ -1,12 +1,7 @@
-## Theme Guide
+## Getting Started
 
-- Updating from the UF CLAS UFL Responsive theme
+- [Upgrading from a previous theme (UF CLAS UFL Responsive)](Upgrading)
 
-## Homepage
-
-- Featured Slider and Story Stacker (legacy)
-- Homepage hero image with content sections
-- UF Homepage template
 
 ### Header and Footer
 - [Changing the site logo](Site-Logo)
@@ -14,10 +9,23 @@
 - Adding site contact information
 - Adding social media links (Facebook, Twitter, YouTube, Instagram, Blog)
 
-## Menus
+### Menus
 
 - Main menu
 - Global menu (header menu)
+
+### Site Settings
+
+- Adding a Google Analytics ID
+- Setting a background color for pages
+- Adding custom CSS
+- Restricting access to pages
+
+## Homepage
+
+- Featured Slider and Story Stacker (legacy)
+- Homepage hero image with content sections
+- UF Homepage template
 
 ## Widgets and Sidebars
 
@@ -29,7 +37,7 @@
 - Changing page templates and layouts
 - Adding page elements with shortcodes
 
-## Site Settings and Advanced Topics
+## Advanced Topics
 
 - Setting the site header image
 - Adding a Google Analytics ID

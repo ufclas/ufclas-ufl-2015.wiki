@@ -1,3 +1,11 @@
+## Sidebars
+
+- Home Left
+- Home Middle
+- Home Right
+- Footer Left
+- Footer Right
+
 ## Recent Posts Widget
 
 ### Recommended Settings
