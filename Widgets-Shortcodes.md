@@ -16,6 +16,8 @@ There is a widget version and a shortcode version of each content element.
 
 Adding theme elements using widgets
 ------------------------------------
+
+![Widgets Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/widgets-shortcodes01.jpg)
  
 Use the widget version to insert into the Page Sections sidebar. 
 
@@ -37,6 +39,8 @@ Use the shortcode version of the element to insert the element into the editor e
 
 ### Inserting the shortcode visually (Shortcode UI):
 
+![Shortcode UI Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/widgets-shortcodes02.jpg)
+
 1. Edit the page and make sure you’re viewing the Visual tab of the editor
 
 2. Click the Add Media button above the editor.
@@ -52,6 +56,8 @@ To edit the shortcode, click the shortcode preview and then click the edit butto
 To reorder the shortcode, you must switch to the Text tab and cut and paste to the desired location.
 
 ### Manually inserting the shortcode (Text):
+
+![Shortcode Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/widgets-shortcodes04.jpg)
 
 1.	Switch to the Text tab of the editor.
 
