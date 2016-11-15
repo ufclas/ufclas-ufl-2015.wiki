@@ -14,6 +14,8 @@ Available Templates
 Default Page Template
 ---------------------
 
+![Default Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates00.jpg)
+
 1. **Page Navigation** - displays menu with links to parent and child pages, if any exist
 
 1. **Page Left Sidebar** - displays any widgets in the _Page Left Sidebar_, if any exist
@@ -24,17 +26,23 @@ Default Page Template
 Right Sidebar, No Left Navigation
 ---------------------------------
 
+![Right Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates02.jpg)
+
 1. **Page Right Sidebar** - displays any widgets in the _Page Right Sidebar_. If no widgets exist, the area is left blank.
 
 
 Full Width Page (no sidebars, no widgets)
 -----------------------------------------
 
+![Full Width Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates03.jpg)
+
 Text fills the width of the content area. Widgets and page left navigation are not displayed.
 
 
 Landing Page
 ------------
+
+![Landing Page Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates05.jpg)
 
 Template used to display a featured image, text, and full-width page sections.
 
@@ -49,6 +57,9 @@ Template used to display a featured image, text, and full-width page sections.
 Landing Page, Full Width
 ------------------------
 
+![Landing Page Full Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates04.png)
+
+
 Flexible template used to display either custom HTML layouts, page elements, or page section widgets. The content area does not have any margins.
 
 1.	**Featured Image (optional)** – displays the page’s featured image, if it exists.
@@ -62,6 +73,9 @@ Flexible template used to display either custom HTML layouts, page elements, or 
 
 Members Only Page
 ------------------------
+
+![Members Example](https://github.com/priscillamc/ufclas-ufl-2015/wiki/docs/page-templates07.jpg)
+
 
 Required to restrict access to certain pages. 
 
