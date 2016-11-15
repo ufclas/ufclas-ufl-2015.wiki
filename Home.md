@@ -7,6 +7,19 @@ Getting Started
 - [Upgrading from a previous theme (UF CLAS UFL Responsive)](Upgrading)
 
 
+Page Layouts and Templates
+--------------------------
+
+- [Page Templates](Page-Templates)
+
+Theme Widgets and Shortcodes
+-----------------------------
+
+- [Theme Widgets and Shortcodes](Widgets-Shortcodes)
+- [Sidebars (Widget Areas)](Widgets-Sidebars)
+- [Replacing the the recent posts widget](Widgets-Recent-Posts)
+- Adding widgets to specific pages
+
 Header and Footer
 ---------------------
 
@@ -35,19 +48,6 @@ Homepage
 - Featured Slider and Story Stacker (legacy)
 - Homepage hero image with content sections
 - UF Homepage template
-
-Page Layouts and Templates
---------------------------
-
-- [Page Templates](Page-Templates)
-
-Theme Widgets and Shortcodes
------------------------------
-
-- [Theme Widgets and Shortcodes](Widgets-Shortcodes)
-- [Sidebars (Widget Areas)](Widgets-Sidebars)
-- [Replacing the the recent posts widget](Widgets-Recent-Posts)
-- Adding widgets to specific pages
 
 Advanced Topics
 ---------------
