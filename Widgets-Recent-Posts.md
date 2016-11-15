@@ -1,14 +1,12 @@
-## Sidebars
+Recent Posts Widget (legacy)
+===============================
 
-- Home Left
-- Home Middle
-- Home Right
-- Footer Left
-- Footer Right
+The Recent Posts widget included with the UFL 2011 theme should be replaced by the List Category Posts widget.
 
-## Recent Posts Widget
+List category post widget
+-------------------------
 
-### Recommended Settings
+Recommended Settings:
 
 | Setting         	| Recommended Value 	|
 |-----------------	|-------------------	|

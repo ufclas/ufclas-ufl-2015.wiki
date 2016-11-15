@@ -1,43 +1,56 @@
-## Getting Started
+UFCLAS UFL 2015 Theme
+=====================
+
+Getting Started
+----------------
 
 - [Upgrading from a previous theme (UF CLAS UFL Responsive)](Upgrading)
 
 
-### Header and Footer
+Header and Footer
+---------------------
+
 - [Changing the site logo](Site-Logo)
 - Setting the site parent organization
 - Adding site contact information
 - Adding social media links (Facebook, Twitter, YouTube, Instagram, Blog)
 
-### Menus
+Menus
+-----
 
 - Main menu
 - Global menu (header menu)
 
-### Site Settings
+Site Settings
+-------------
 
 - Adding a Google Analytics ID
 - Setting a background color for pages
 - Adding custom CSS
 - Restricting access to pages
 
-## Homepage
+Homepage
+--------
 
 - Featured Slider and Story Stacker (legacy)
 - Homepage hero image with content sections
 - UF Homepage template
 
-## Widgets and Sidebars
+Page Layouts and Templates
+--------------------------
 
-- [Adding the recent posts widget](Widgets)
+- [Page Templates](Page-Templates)
+
+Theme Widgets and Shortcodes
+-----------------------------
+
+- [Theme Widgets and Shortcodes](Widgets-Shortcodes)
+- [Sidebars (Widget Areas)](Widgets-Sidebars)
+- [Replacing the the recent posts widget](Widgets-Recent-Posts)
 - Adding widgets to specific pages
 
-## Page Templates and Page Elements
-
-- Changing page templates and layouts
-- Adding page elements with shortcodes
-
-## Advanced Topics
+Advanced Topics
+---------------
 
 - Setting the site header image
 - Adding a Google Analytics ID
@@ -45,6 +58,7 @@
 - Adding custom CSS
 - Restricting access to pages
 
-## Bug reports and contributions
+Bug reports and contributions
+-----------------------------
 
 - Contact [CLAS IT](https://it.clas.ufl.edu/forms/request/)
