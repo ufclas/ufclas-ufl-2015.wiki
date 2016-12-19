@@ -1,59 +1,58 @@
-UFCLAS UFL 2015 Theme
-=====================
+UFCLAS UFL 2015 Documentation
+=============================
 
 Getting Started
 ----------------
 
-- [Upgrading from a previous theme (UF CLAS UFL Responsive)](Upgrading)
+- [Upgrading from the legacy theme (UF CLAS UFL Responsive)](Upgrading)
 
 
 Page Layouts and Templates
 --------------------------
 
 - [Page Templates](Page-Templates)
+- [Home Page Layouts](Page-Templates-Home)
 
-Theme Widgets and Shortcodes
+Widgets and Shortcodes
 -----------------------------
 
-- [Theme Widgets and Shortcodes](Widgets-Shortcodes)
+- [Widgets and Shortcodes](Widgets-Shortcodes)
 - [Sidebars (Widget Areas)](Widgets-Sidebars)
 - [Replacing the the recent posts widget](Widgets-Recent-Posts)
 - Adding widgets to specific pages
+
+Menus
+-----
+
+- [Overview](Menus)
 
 Header and Footer
 ---------------------
 
 - [Changing the site logo](Site-Logo)
-- Setting the site parent organization
 - Adding site contact information
 - Adding social media links (Facebook, Twitter, YouTube, Instagram, Blog)
-
-Menus
------
-
-- Main menu
-- Global menu (header menu)
+- Menus
 
 Site Settings
 -------------
 
-- Adding a Google Analytics ID
+- [Adding a Google Analytics ID](Theme-Options#Google-Analytics)
 - Setting a background color for pages
 - Adding custom CSS
 - Restricting access to pages
 
-Homepage
---------
 
-- Featured Slider and Story Stacker (legacy)
-- Homepage hero image with content sections
-- UF Homepage template
+
+Theme Options
+-------------
+
+- [Setting the site parent organization]()
 
 Advanced Topics
 ---------------
 
 - Setting the site header image
-- Adding a Google Analytics ID
 - Setting a background color
 - Adding custom CSS
 - Restricting access to pages
