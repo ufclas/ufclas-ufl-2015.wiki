@@ -9,10 +9,14 @@ Notes for Developers
 --------------------
 
 ### Updates
-This theme is still under development, so updates and bug fixes still happen regularly. To receive notice of updates, [watch](https://help.github.com/articles/watching-repositories/) this repository and use a plugin like [WP Pusher](https://wppusher.com/) to get the latest changes from GitHub.
+This theme is still under development, so updates and bug fixes still happen regularly. To receive notice of updates, [watch](https://help.github.com/articles/watching-repositories/) this repository and use a plugin like [WP Pusher](https://wppusher.com/) to get the latest changes from GitHub's master branch.
+
+If you plan on making your own customizations, fork this repository to make it easier to grab any relevant changes. This hasn't been tested as a parent theme.
 
 ### Using Grunt
-The template includes files used by [Grunt](https://gruntjs.com/getting-started) to process the CSS files and minify JavaScript files. If you don't want to install npm, so you can try alternatives like [Koala](http://koala-app.com/).
+The template includes files used by [Grunt](https://gruntjs.com/getting-started) to process the CSS files and minify JavaScript files. See [WordPress: Developing with Sass and Grunt.js](https://www.lynda.com/Grunt-js-tutorials/WordPress-Developing-Sass-Grunt-js/372540-2.html).
+
+If you don't want to install Node or use the command line SASS tools, try alternatives like [Koala](http://koala-app.com/).
 
 ### SVG logo
 You must allow SVG uploads in WordPress. The SVG logo must be formatted so that it can be used for both the desktop and mobile views. 
@@ -40,5 +44,9 @@ The final SVG file should look like this:
   </g>
 </svg>
 ```
+
+### Contributing code and Reporting Problems
+
+See the GitHub Issues tab for known bugs and feature requests. Pull requests are welcome.
 
 For questions or to report an issue, contact [CLAS IT](https://it.clas.ufl.edu/forms/request/)
