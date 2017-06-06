@@ -11,7 +11,7 @@ Notes for Developers
 ### Updates
 This theme is still under development, so updates and bug fixes still happen regularly. To receive notice of updates, [watch](https://help.github.com/articles/watching-repositories/) this repository and use a plugin like [WP Pusher](https://wppusher.com/) to get the latest changes from GitHub's master branch.
 
-If you plan on making your own customizations, fork this repository to make it easier to grab any relevant changes. This hasn't been tested as a parent theme.
+If you plan on making your own customizations, [fork this repository](https://help.github.com/articles/fork-a-repo/) to make it easier to grab any relevant changes. This hasn't been tested as a parent theme.
 
 ### Using Grunt
 To edit the CSS, you'll need to use SASS. The template includes files to process the CSS files and minify the JavaScript using a Node.js package called [Grunt](https://gruntjs.com/getting-started). For a detailed tutorial, see [WordPress: Developing with Sass and Grunt.js](https://www.lynda.com/Grunt-js-tutorials/WordPress-Developing-Sass-Grunt-js/372540-2.html).
