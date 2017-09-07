@@ -21,6 +21,8 @@ If you don't want to install Node or use other command-line SASS tools, try alte
 ### SVG logo
 You must allow SVG uploads in WordPress. The SVG logo must be formatted so that it can be used for both the desktop and mobile views. 
 
+Tip: Optimize your SVG's file size first using [SVGOMG](https://jakearchibald.github.io/svgomg/).
+
 Open the SVG file in a text editor. 
 
 - Add xml and doctype tags so that the files are served with correct content type on server
